@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Contacto | Aldonza</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Montserrat',sans-serif;
+    background:#f8f6f5;
+    color:#333;
+}
+
+header{
+    background:#b5a7a3;
+    padding:25px;
+    text-align:center;
+}
+
+header h1{
+    font-family:'Cormorant Garamond',serif;
+    color:white;
+    font-size:2.8rem;
+}
+
+.container{
+    width:1100px;
+    max-width:90%;
+    margin:60px auto;
+}
+
+.contacto-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+}
+
+.bloque{
+    background:white;
+    padding:40px;
+    border-radius:8px;
+    box-shadow:0 3px 15px rgba(0,0,0,0.08);
+}
+
+h2{
+    font-family:'Cormorant Garamond',serif;
+    font-size:2.5rem;
+    margin-bottom:20px;
+    color:#b5a7a3;
+}
+
+.descripcion{
+    line-height:1.8;
+    margin-bottom:25px;
+}
+
+.dato{
+    margin-bottom:15px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+}
+
+input,
+textarea{
+    padding:12px;
+    margin-bottom:15px;
+    border:1px solid #ddd;
+    border-radius:4px;
+    font-family:'Montserrat',sans-serif;
+}
+
+textarea{
+    min-height:140px;
+    resize:vertical;
+}
+
+button{
+    background:#b5a7a3;
+    color:white;
+    border:none;
+    padding:15px;
+    cursor:pointer;
+    border-radius:4px;
+}
+
+button:hover{
+    background:#9f918d;
+}
+
+.volver{
+    display:inline-block;
+    margin-bottom:25px;
+    background:#b5a7a3;
+    color:white;
+    text-decoration:none;
+    padding:10px 20px;
+    border-radius:4px;
+}
+
+.volver:hover{
+    background:#9f918d;
+}
+
+footer{
+    background:#b5a7a3;
+    color:white;
+    text-align:center;
+    padding:25px;
+    margin-top:50px;
+}
+
+@media(max-width:900px){
+
+    .contacto-grid{
+        grid-template-columns:1fr;
+    }
+
+}
+.volver-container{
+    width:90%;
+    max-width:1200px;
+    margin:20px auto;
+}
+
+.volver-btn{
+    background:#b5a7a3;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:4px;
+    cursor:pointer;
+    font-family:'Montserrat',sans-serif;
+}
+
+.volver-btn:hover{
+    background:#9f918d;
+}
+
+</style>
+</head>
+<div class="volver-container">
+    <button onclick="history.back()" class="volver-btn">
+        ← Volver atrás
+    </button>
+</div>
+
+<body>
+
+<header>
+    <h1>Aldonza</h1>
+</header>
+
+<div class="container">
+
+    <a href="index.html" class="volver">
+        ← Volver al inicio
+    </a>
+
+    <div class="contacto-grid">
+
+        <div class="bloque">
+
+            <h2>Sobre Aldonza</h2>
+
+            <p class="descripcion">
+                En Aldonza creemos que la joyería es mucho más que un complemento.
+                Cada pieza está pensada para aportar elegancia, personalidad y un toque
+                especial a cualquier momento. Nuestra colección se centra en diseños
+                sencillos, delicados y atemporales, inspirados en la belleza de los
+                pequeños detalles y en la artesanía tradicional.
+            </p>
+
+            <p class="descripcion">
+                Actualmente ofrecemos una selección exclusiva de pendientes,
+                entre ellos nuestros modelos Gotas, Perlas y Estrellitas, diseñados
+                para acompañarte tanto en el día a día como en ocasiones especiales.
+            </p>
+
+            <div class="dato">
+                <strong>Titular:</strong> Javier Llamazares Aldonza
+            </div>
+
+            <div class="dato">
+                <strong>NIF:</strong> 18076778K
+            </div>
+
+            <div class="dato">
+                <strong>Dirección:</strong>
+                Calle Padre Isla, 24002, León (España)
+            </div>
+
+            <div class="dato">
+                <strong>Teléfono:</strong>
+                722 193 071
+            </div>
+
+            <div class="dato">
+                <strong>Email:</strong>
+                llamazaresaldonzajavier@gmail.com
+            </div>
+
+        </div>
+
+        <div class="bloque">
+
+            <h2>Formulario de contacto</h2>
+
+            <form onsubmit="enviarFormulario(event)">
+
+                <input
+                    type="text"
+                    placeholder="Nombre completo"
+                    required>
+
+                <input
+                    type="email"
+                    placeholder="Correo electrónico"
+                    required>
+
+                <textarea
+                    placeholder="Escribe tu consulta..."
+                    required></textarea>
+
+                <button type="submit">
+                    Enviar consulta
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Aldonza. Todos los derechos reservados.
+</footer>
+
+<script>
+
+function enviarFormulario(event){
+
+    event.preventDefault();
+
+    alert(
+        "Consulta enviada correctamente. Esta es una web académica y no se enviará ningún mensaje real."
+    );
+
+}
+
+</script>
+
+</body>
+</html>

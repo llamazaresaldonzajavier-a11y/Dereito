@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Pago Seguro | Aldonza</title>
+
+<style>
+
+body{
+    font-family: Arial, sans-serif;
+    background:#f5f5f5;
+    margin:0;
+}
+
+.container{
+    max-width:800px;
+    margin:50px auto;
+    background:white;
+    padding:40px;
+    border-radius:8px;
+    box-shadow:0 0 15px rgba(0,0,0,.1);
+}
+
+h1{
+    text-align:center;
+    color:#b5a7a3;
+}
+
+.form-group{
+    margin-bottom:20px;
+}
+
+label{
+    display:block;
+    margin-bottom:8px;
+}
+
+input, select{
+    width:100%;
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:4px;
+}
+
+.resumen{
+    background:#f8f8f8;
+    padding:20px;
+    margin-top:20px;
+    border-radius:5px;
+}
+
+.btn{
+    width:100%;
+    background:#b5a7a3;
+    color:white;
+    border:none;
+    padding:15px;
+    margin-top:20px;
+    cursor:pointer;
+    border-radius:4px;
+    font-size:16px;
+}
+
+.btn:hover{
+    background:#9f918d;
+}
+
+.aviso{
+    margin-top:20px;
+    font-size:12px;
+    color:#666;
+    text-align:center;
+}
+.volver-container{
+    width:90%;
+    max-width:1200px;
+    margin:20px auto;
+}
+
+.volver-btn{
+    background:#b5a7a3;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:4px;
+    cursor:pointer;
+    font-family:'Montserrat',sans-serif;
+}
+
+.volver-btn:hover{
+    background:#9f918d;
+}
+
+</style>
+</head>
+       <div class="volver-container">
+       <button onclick="history.back()" class="volver-btn">
+        ← Volver atrás
+        </button>
+        </div>
+<body>
+
+<div class="container">
+
+    <h1>Finalizar compra</h1>
+
+    <form>
+
+        <div class="form-group">
+            <label>Nombre y apellidos</label>
+            <input type="text">
+        </div>
+
+        <div class="form-group">
+            <label>Correo electrónico</label>
+            <input type="email">
+        </div>
+
+        <div class="form-group">
+            <label>Dirección de envío</label>
+            <input type="text">
+        </div>
+
+        <div class="form-group">
+            <label>Número de tarjeta</label>
+            <input type="text" placeholder="1234 5678 9012 3456">
+        </div>
+
+        <div class="form-group">
+            <label>Fecha de caducidad</label>
+            <input type="text" placeholder="MM/AA">
+        </div>
+
+        <div class="form-group">
+            <label>CVV</label>
+            <input type="text" placeholder="123">
+        </div>
+
+    </form>
+
+    <div class="resumen">
+        <h3>Resumen del pedido</h3>
+        <p>Productos: 119,97 €</p>
+        <strong>Total: 119,97 €</strong>
+    </div>
+
+    <button class="btn" onclick="mostrarMensaje()">
+        Pagar ahora
+    </button>
+
+    <div class="aviso">
+        Esta página es una simulación académica y no procesa pagos reales.
+    </div>
+
+</div>
+
+<script>
+
+function mostrarMensaje(){
+
+    alert(
+        "Pedido realizado correctamente. Esta es una simulación académica y no se ha procesado ningún pago real."
+    );
+
+}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,814 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Aldonza</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+/* GENERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: #ffffff;
+    color: #333;
+}
+
+/* HEADER */
+
+header {
+    background: #b5a7a3;
+    min-height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 60px;
+}
+
+.logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.2rem;
+    color: white;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    margin-left: 30px;
+    font-size: 0.95rem;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    opacity: 0.7;
+}
+
+/* HERO */
+
+.hero {
+    display: flex;
+    justify-content: center;
+    padding: 60px 0;
+    background: white;
+}
+
+.hero-container {
+    width: 1200px;
+    max-width: 90%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: #f1e0db;
+}
+
+.hero-img img {
+    width: 100%;
+    height: 650px;
+    object-fit: cover;
+    display: block;
+}
+
+.hero-text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    padding: 40px;
+}
+
+.hero-text h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 4rem;
+    font-weight: 400;
+    margin-bottom: 15px;
+    color: #444;
+}
+
+.hero-text p {
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    margin-bottom: 35px;
+}
+
+.btn {
+    display: inline-block;
+    text-decoration: none;
+    background: #b5a7a3;
+    color: white;
+    padding: 15px 35px;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #9f918d;
+}
+
+/* PRODUCTOS */
+
+.productos {
+    padding: 80px 10%;
+}
+
+.productos h2 {
+    text-align: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 3rem;
+    margin-bottom: 50px;
+}
+
+.grid-productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.producto {
+    border: 1px solid #eeeeee;
+    background: white;
+    text-align: center;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.producto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.producto img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.producto h3 {
+    margin-top: 20px;
+}
+
+.producto p {
+    margin: 15px 0;
+    color: #666;
+}
+
+.producto button {
+    margin-bottom: 20px;
+    padding: 10px 20px;
+    border: none;
+    background: #b5a7a3;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.producto button:hover {
+    background: #9f918d;
+}
+
+/* FOOTER */
+
+footer {
+    background: #b5a7a3;
+    color: white;
+    margin-top: 80px;
+}
+
+.footer-contenedor {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 50px 20px;
+}
+
+.footer-col {
+    display: flex;
+    flex-direction: column;
+    margin: 20px;
+    min-width: 220px;
+}
+
+.footer-col h3 {
+    margin-bottom: 20px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.4rem;
+}
+
+.footer-col a {
+ font-size: 13px;
+}
+
+.footer-col a:hover {
+    text-decoration: underline;
+}
+
+.footer-col p {
+ margin-bottom: 8px;
+ font-size: 13px;
+}
+
+.cookie-reopen {
+    background: none;
+    border: none;
+    color: white;
+    text-align: left;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+    text-decoration: underline;
+    margin-top: 10px;
+}
+
+.copy {
+ text-align: center;
+ padding: 20px;
+ font-size: 12px;
+ border-top: 1px solid rgba(255,255,255,0.3);
+}
+
+/* BANNER COOKIES */
+
+#cookie-banner {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: #2d2d2d;
+    color: white;
+    padding: 25px 40px;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    z-index: 9999;
+    box-shadow: 0 -4px 20px rgba(0,0,0,0.15);
+}
+
+.cookie-content {
+    width: 100%;
+    max-width: 1200px;
+}
+
+.cookie-content h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.8rem;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+#cookie-banner p {
+    font-size: 13px;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+#cookie-banner a {
+    color: white;
+    text-decoration: underline;
+}
+
+.cookie-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.cookie-buttons button,
+#saveSettings {
+    border: 1px solid #b5a7a3;
+    padding: 11px 22px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.accept-btn {
+    background: #b5a7a3;
+    color: white;
+}
+
+.reject-btn,
+.config-btn {
+    background: transparent;
+    color: white;
+}
+
+.cookie-buttons button:hover,
+#saveSettings:hover {
+    background: #9f918d;
+    color: white;
+}
+
+/* CONFIGURACIÓN DE COOKIES */
+
+#cookie-settings {
+    background: #3a3a3a;
+    padding: 20px;
+    margin-top: 20px;
+    border: 1px solid #666;
+    border-radius: 5px;
+}
+
+#cookie-settings h3 {
+    margin-bottom: 15px;
+}
+
+#cookie-settings[hidden] {
+    display: none;
+}
+
+.cookie-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 15px 0;
+    font-size: 14px;
+}
+
+.cookie-option input {
+    width: 17px;
+    height: 17px;
+    accent-color: #b5a7a3;
+}
+
+#saveSettings {
+    background: #b5a7a3;
+    color: white;
+    margin-top: 15px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 900px) {
+
+    header {
+        flex-direction: column;
+        height: auto;
+        padding: 20px;
+    }
+
+    nav {
+        margin-top: 15px;
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 10px;
+    }
+
+    .hero-container {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-img img {
+        height: 450px;
+    }
+
+    .hero-text h1 {
+        font-size: 3rem;
+    }
+
+    #cookie-banner {
+        padding: 25px 20px;
+        text-align: center;
+    }
+
+    .cookie-buttons {
+        justify-content: center;
+    }
+
+    .cookie-option {
+        justify-content: flex-start;
+        text-align: left;
+    }
+}
+
+@media(max-width: 500px) {
+
+    .hero {
+        padding: 30px 0;
+    }
+
+    .hero-img img {
+        height: 350px;
+    }
+
+    .hero-text {
+        padding: 35px 20px;
+    }
+
+    .hero-text h1 {
+        font-size: 2.7rem;
+    }
+
+    .productos {
+        padding: 50px 6%;
+    }
+
+    .productos h2 {
+        font-size: 2.4rem;
+    }
+
+    #cookie-banner {
+        max-height: 85vh;
+        overflow-y: auto;
+    }
+
+    .cookie-buttons {
+        flex-direction: column;
+    }
+
+    .cookie-buttons button {
+        width: 100%;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+    <div class="logo">
+        Aldonza
+    </div>
+
+    <nav>
+        <a href="fontend.html">Inicio</a>
+        <a href="#">Tienda</a>
+        <a href="#">Colecciones</a>
+        <a href="contacto.html">Contacto</a>
+        <a href="carro.html">Carrito</a>
+    </nav>
+
+</header>
+
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <div class="hero-container">
+
+        <div class="hero-img">
+            <img src="imagen-principal.jpg" alt="Colección principal">
+        </div>
+
+        <div class="hero-text">
+
+            <h1>Aldonza</h1>
+
+            <p>Moda y complementos</p>
+
+            <a href="#" class="btn">
+                Descubrir colección
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PRODUCTOS -->
+
+<section class="productos">
+
+    <h2>Productos destacados</h2>
+
+    <div class="grid-productos">
+
+        <div class="producto">
+
+            <img src="producto1.png" alt="Gota">
+
+            <h3>Gotas</h3>
+
+            <p>39,99 €</p>
+
+            <button
+            onclick="window.location.href='prod1.html'">
+            Ver producto
+            </button>
+
+        </div>
+
+        <div class="producto">
+
+            <img src="producto2.png" alt="Perlas">
+
+            <h3>Perlas</h3>
+
+            <p>49,99 €</p>
+
+            <button
+             onclick="window.location.href='prod2.html'">
+            Ver producto
+            </button>
+
+        </div>
+
+        <div class="producto">
+
+            <img src="producto3.png" alt="Estrellitas">
+
+            <h3>Estrellitas</h3>
+
+            <p>29,99 €</p>
+
+            <button
+            onclick="window.location.href='prod3.html'">
+            Ver producto
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="footer-contenedor">
+
+        <div class="footer-col">
+
+            <h3>Información Legal</h3>
+
+            <a href="avisolegal.html">Aviso Legal</a>
+            <a href="polpriv.html">Política de Privacidad</a>
+            <a href="cookies.html">Política de Cookies</a>
+
+        </div>
+
+        <div class="footer-col">
+
+            <h3>Condiciones</h3>
+
+            <a href="contr.html">Condiciones de Contratación y Venta</a>
+            <a href="poldev.html">Política de Devoluciones</a>
+
+        </div>
+
+        <div class="footer-col">
+
+            <h3>Datos de la Empresa</h3>
+
+            <p>Javier Llamazares Aldonza</p>
+            <p>NIF: 18076778K</p>
+            <p>Calle Padre Isla</p>
+            <p>24002 León</p>
+            <p>España</p>
+            <p>llamazaresaldonzajavier@gmail.com</p>
+            <p>722 193 071</p>
+            <button type="button" class="cookie-reopen" id="reopenCookies">
+                Configurar cookies
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="copy">
+        © 2026 Aldonza S.L. Todos los derechos reservados.
+    </div>
+
+</footer>
+
+
+<!-- BANNER DE COOKIES -->
+
+<div id="cookie-banner">
+
+    <div class="cookie-content">
+
+        <h3>Configuración de cookies</h3>
+
+        <p>
+            JOYERÍA ALDONZA utiliza cookies propias y de terceros para garantizar
+            el correcto funcionamiento del sitio web y, si lo autorizas, analizar
+            la navegación mediante Google Analytics y utilizar cookies publicitarias.
+            Puedes aceptar todas las cookies, rechazarlas o configurar tus preferencias.
+            Para más información consulta nuestra
+            <a href="cookies.html">Política de Cookies</a>.
+        </p>
+
+        <div class="cookie-buttons">
+
+            <button type="button" id="rejectCookies" class="reject-btn">
+                Rechazar cookies
+            </button>
+
+            <button type="button" id="configCookies" class="config-btn">
+                Configurar cookies
+            </button>
+
+            <button type="button" id="acceptCookies" class="accept-btn">
+                Aceptar todas
+            </button>
+
+        </div>
+
+        <!-- PANEL DE CONFIGURACIÓN -->
+
+        <div id="cookie-settings" hidden>
+
+            <h3>Preferencias de cookies</h3>
+
+            <label class="cookie-option">
+                <input type="checkbox" checked disabled>
+                Cookies técnicas (obligatorias)
+            </label>
+
+            <label class="cookie-option">
+                <input type="checkbox" id="analyticsCookies">
+                Cookies de análisis (Google Analytics)
+            </label>
+
+            <label class="cookie-option">
+                <input type="checkbox" id="adCookies">
+                Cookies de publicidad comportamental
+            </label>
+
+            <button type="button" id="saveSettings">
+                Guardar mi configuración
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const banner = document.getElementById("cookie-banner");
+    const settings = document.getElementById("cookie-settings");
+
+    const acceptButton = document.getElementById("acceptCookies");
+    const rejectButton = document.getElementById("rejectCookies");
+    const configButton = document.getElementById("configCookies");
+    const saveButton = document.getElementById("saveSettings");
+    const reopenButton = document.getElementById("reopenCookies");
+
+    const analyticsCheckbox = document.getElementById("analyticsCookies");
+    const adsCheckbox = document.getElementById("adCookies");
+
+    // Recuperar preferencias guardadas
+
+    function getPreferences() {
+
+        try {
+            return JSON.parse(localStorage.getItem("cookiesPreferences"));
+        } catch (error) {
+            return null;
+        }
+
+    }
+
+    // Mostrar el banner si todavía no se ha elegido
+
+    const savedPreferences = getPreferences();
+
+    if (!savedPreferences) {
+
+        banner.style.display = "flex";
+
+    } else {
+
+        analyticsCheckbox.checked = savedPreferences.analytics;
+        adsCheckbox.checked = savedPreferences.ads;
+
+    }
+
+    // Guardar preferencias
+
+    function savePreferences(analytics, ads) {
+
+        const preferences = {
+
+            necessary: true,
+            analytics: analytics,
+            ads: ads,
+            date: new Date().toISOString()
+
+        };
+
+        localStorage.setItem(
+            "cookiesPreferences",
+            JSON.stringify(preferences)
+        );
+
+        banner.style.display = "none";
+        settings.hidden = true;
+
+        // La activación real de herramientas de análisis y publicidad
+        // debe conectarse aquí, después de obtener el consentimiento.
+
+    }
+
+    // Aceptar todas las cookies
+
+    acceptButton.addEventListener("click", function () {
+
+        analyticsCheckbox.checked = true;
+        adsCheckbox.checked = true;
+
+        savePreferences(true, true);
+
+    });
+
+    // Rechazar cookies opcionales
+
+    rejectButton.addEventListener("click", function () {
+
+        analyticsCheckbox.checked = false;
+        adsCheckbox.checked = false;
+
+        savePreferences(false, false);
+
+    });
+
+    // Abrir o cerrar configuración
+
+    configButton.addEventListener("click", function () {
+
+        settings.hidden = !settings.hidden;
+
+        if (!settings.hidden) {
+
+            const preferences = getPreferences();
+
+            if (preferences) {
+
+                analyticsCheckbox.checked = preferences.analytics;
+                adsCheckbox.checked = preferences.ads;
+
+            }
+
+        }
+
+    });
+
+    // Guardar configuración personalizada
+
+    saveButton.addEventListener("click", function () {
+
+        savePreferences(
+            analyticsCheckbox.checked,
+            adsCheckbox.checked
+        );
+
+    });
+
+    // Volver a abrir la configuración desde el footer
+
+    reopenButton.addEventListener("click", function () {
+
+        const preferences = getPreferences();
+
+        if (preferences) {
+
+            analyticsCheckbox.checked = preferences.analytics;
+            adsCheckbox.checked = preferences.ads;
+
+        }
+
+        settings.hidden = true;
+        banner.style.display = "flex";
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>

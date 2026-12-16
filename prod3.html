@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Estrellitas | Aldonza</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:#fff;
+    color:#333;
+}
+
+header{
+    background:#b5a7a3;
+    padding:20px;
+    text-align:center;
+}
+
+header h1{
+    color:white;
+    font-size:2rem;
+}
+
+.contenedor{
+    max-width:1200px;
+    margin:50px auto;
+    padding:0 20px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+}
+
+.galeria{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:15px;
+}
+
+.galeria img{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+    border-radius:4px;
+}
+
+.info h2{
+    font-size:2.5rem;
+    margin-bottom:15px;
+}
+
+.precio{
+    font-size:2rem;
+    color:#b5a7a3;
+    margin-bottom:20px;
+}
+
+.descripcion{
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+.botones{
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+}
+
+.btn{
+    padding:15px 30px;
+    border:none;
+    cursor:pointer;
+    border-radius:4px;
+    font-size:15px;
+}
+
+.comprar{
+    background:#b5a7a3;
+    color:white;
+}
+
+.carrito{
+    background:#eee;
+}
+
+.btn:hover{
+    opacity:0.9;
+}
+
+.mensaje{
+    margin-top:20px;
+    color:green;
+    display:none;
+}
+
+@media(max-width:900px){
+
+    .contenedor{
+        grid-template-columns:1fr;
+    }
+
+}
+.volver-container{
+    width:90%;
+    max-width:1200px;
+    margin:20px auto;
+}
+
+.volver-btn{
+    background:#b5a7a3;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:4px;
+    cursor:pointer;
+    font-family:'Montserrat',sans-serif;
+}
+
+.volver-btn:hover{
+    background:#9f918d;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="volver-container">
+    <button onclick="history.back()" class="volver-btn">
+        ← Volver atrás
+    </button>
+    </div>
+    <h1>Aldonza</h1>
+</header>
+
+<div class="contenedor">
+
+    <div class="galeria">
+
+        <img src="producto3.png" alt="Vestido Beige">
+        <img src="prod3.2.png" alt="Vestido Beige">
+        <img src="prod3.3.png" alt="Vestido Beige">
+        <img src="prod3.4.png" alt="Vestido Beige">
+
+    </div>
+
+    <div class="info">
+
+        <h2>Estrellitas</h2>
+
+        <div class="precio">
+            29,99 €
+        </div>
+
+        <div class="descripcion">
+            Pendientes chapados en oro con brillantitos formando una estrella
+        </div>
+
+        <div class="botones">
+
+            <button class="btn comprar"
+            onclick="window.location.href='aceptcontr.html'">
+
+                Comprar ahora
+
+            </button>
+
+            <button class="btn carrito"
+            onclick="agregarCarrito()">
+
+                Añadir al carrito
+
+            </button>
+
+        </div>
+
+        <div id="mensajeCarrito" class="mensaje">
+            Producto añadido al carrito correctamente.
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+    function agregarCarrito(){
+
+    const producto = {
+        nombre: "Pendientes Estrellitas",
+        precio: 39.99,
+        imagen: "producto3"
+    };
+
+    let carrito =
+    JSON.parse(localStorage.getItem("carrito")) || [];
+
+    carrito.push(producto);
+
+    localStorage.setItem(
+        "carrito",
+        JSON.stringify(carrito)
+    );
+
+    alert("Producto añadido al carrito");
+}
+
+
+
+</script>
+
+</body>
+</html>
