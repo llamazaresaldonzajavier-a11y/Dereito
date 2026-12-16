@@ -141,10 +141,28 @@ input, select{
     </form>
 
     <div class="resumen">
-        <h3>Resumen del pedido</h3>
-        <p>Productos: 119,97 €</p>
-        <strong>Total: 119,97 €</strong>
-    </div>
+    <h3>Resumen del pedido</h3>
+
+    <p id="importeProductos">
+        Productos: 0,00 €
+    </p>
+
+    <strong id="totalPedido">
+        Total: 0,00 €
+    </strong>
+</div>
+
+<div style="margin-top:20px;">
+    <label>
+        <input type="checkbox" id="confirmacionFinal">
+        Confirmo que he leído y acepto las Condiciones Generales de
+        Contratación y que el pedido implica una obligación de pago.
+    </label>
+</div>
+
+<button class="btn" id="btnPago" disabled>
+    Realizar pedido con obligación de pago
+</button>
 
     <button class="btn" onclick="mostrarMensaje()">
         Pagar ahora
