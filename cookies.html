@@ -2,450 +2,876 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <div class="volver-container">
-    <button onclick="history.back()" class="volver-btn">
-        ← Volver atrás
-    </button>
-    </div>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Política de Cookies | Joyería Aldonza</title>
-    <meta name="description" content="Política de Cookies de Joyería Aldonza. Información sobre el uso de cookies, consentimiento y privacidad.">
+<title>Política de Cookies | Joyería Aldonza</title>
+<meta name="description" content="Política de Cookies de Joyería Aldonza. Información sobre el uso de cookies, consentimiento, privacidad y protección de datos.">
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-        body {
-            font-family: Arial, Helvetica, sans-serif;
-            background: #ffffff;
-            color: #333333;
-            line-height: 1.8;
-        }
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #ffffff;
+    color: #333333;
+    line-height: 1.8;
+}
 
-        .container {
-            width: 100%;
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 65px 25px;
-        }
+.volver-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 20px auto;
+}
 
-        h1 {
-            font-size: 34px;
-            font-weight: 600;
-            color: #171717;
-            margin-bottom: 10px;
-            letter-spacing: -0.5px;
-        }
+.volver-btn {
+    background: #b5a7a3;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    transition: background 0.3s;
+}
 
-        .fecha {
-            font-size: 13px;
-            color: #888888;
-            margin-bottom: 35px;
-        }
+.volver-btn:hover {
+    background: #9f918d;
+}
 
-        h2 {
-            font-size: 19px;
-            font-weight: 600;
-            color: #202020;
-            margin-top: 35px;
-            margin-bottom: 14px;
-        }
+.container {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 45px 25px 65px;
+}
 
-        h3 {
-            font-size: 16px;
-            font-weight: 600;
-            color: #333333;
-            margin-top: 22px;
-            margin-bottom: 10px;
-        }
+h1 {
+    font-size: 34px;
+    font-weight: 600;
+    color: #171717;
+    margin-bottom: 10px;
+    letter-spacing: -0.5px;
+}
 
-        p {
-            font-size: 15px;
-            margin-bottom: 15px;
-        }
+.fecha {
+    font-size: 13px;
+    color: #888888;
+    margin-bottom: 35px;
+}
 
-        ul {
-            padding-left: 25px;
-            margin: 12px 0 20px;
-        }
+h2 {
+    font-size: 19px;
+    font-weight: 600;
+    color: #202020;
+    margin-top: 35px;
+    margin-bottom: 14px;
+}
 
-        li {
-            font-size: 15px;
-            margin-bottom: 7px;
-        }
+h3 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #333333;
+    margin-top: 22px;
+    margin-bottom: 10px;
+}
 
-        a {
-            color: #333333;
-            text-decoration: underline;
-            text-underline-offset: 3px;
-        }
+p {
+    font-size: 15px;
+    margin-bottom: 15px;
+}
 
-        a:hover {
-            color: #999999;
-        }
+ul {
+    padding-left: 25px;
+    margin: 12px 0 20px;
+}
 
-        strong {
-            color: #222222;
-            font-weight: 600;
-        }
+li {
+    font-size: 15px;
+    margin-bottom: 7px;
+}
 
-        footer {
-            border-top: 1px solid #eeeeee;
-            margin-top: 55px;
-            padding-top: 22px;
-            text-align: center;
-            font-size: 12px;
-            color: #999999;
-        }
+a {
+    color: #333333;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
 
-        @media (max-width: 600px) {
-            .container {
-                padding: 40px 20px;
-            }
+a:hover {
+    color: #999999;
+}
 
-            h1 {
-                font-size: 27px;
-            }
+strong {
+    color: #222222;
+    font-weight: 600;
+}
 
-            h2 {
-                font-size: 17px;
-            }
+.tabla-container {
+    width: 100%;
+    overflow-x: auto;
+    margin: 20px 0;
+}
 
-            p, li {
-                font-size: 14px;
-            }
-        }
-          .volver-container{
-          width:90%;
-         max-width:1200px;
-         margin:20px auto;
-          }
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 550px;
+    font-size: 14px;
+}
 
-        .volver-btn{
-        background:#b5a7a3;
-        color:white;
-        border:none;
-        padding:10px 20px;
-        border-radius:4px;
-        cursor:pointer;
-        font-family:'Montserrat',sans-serif;
-        }
+th, td {
+    border: 1px solid #e8e8e8;
+    padding: 12px;
+    text-align: left;
+}
 
-        .volver-btn:hover{
-        background:#9f918d;
-        }
-    </style>
+th {
+    background: #f7f5f4;
+    font-weight: 600;
+    color: #333333;
+}
+
+footer {
+    border-top: 1px solid #eeeeee;
+    margin-top: 55px;
+    padding-top: 22px;
+    text-align: center;
+    font-size: 12px;
+    color: #999999;
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 35px 20px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+
+    h2 {
+        font-size: 17px;
+    }
+
+    p, li {
+        font-size: 14px;
+    }
+
+    .volver-container {
+        margin: 15px auto;
+    }
+}
+</style>
 </head>
 
 <body>
 
+<div class="volver-container">
+    <button onclick="history.back()" class="volver-btn">
+        ← Volver atrás
+    </button>
+</div>
+
 <main class="container">
 
-    <h1>POLÍTICA DE COOKIES</h1>
-    <p class="fecha">Última actualización: 10 de diciembre de 2026</p>
-
-    <h2>1. IDENTIFICACIÓN DEL RESPONSABLE</h2>
-
-    <p><strong>Titular de la página web:</strong> JOYERÍA ALDONZA</p>
-    <p><strong>Responsable:</strong> Javier Llamazares Aldonza</p>
-    <p><strong>NIF:</strong> 18076778K</p>
-    <p><strong>Domicilio:</strong> Calle Padre Isla, 24002, León (León), España</p>
-    <p><strong>Teléfono:</strong> 722 193 071</p>
-    <p><strong>Correo electrónico:</strong> llamazaresaldonzajavier@gmail.com</p>
-
-    <h2>2. ¿QUÉ SON LAS COOKIES?</h2>
-
-    <p>
-        Las cookies son pequeños archivos de texto que un sitio web almacena
-        en el dispositivo del usuario al acceder a determinadas páginas.
-        Permiten recordar información sobre la visita, mejorar la experiencia
-        de navegación, garantizar el correcto funcionamiento del sitio web
-        y obtener información estadística sobre el uso de la página.
-    </p>
-
-    <p>Las cookies no contienen virus ni dañan el dispositivo del usuario.</p>
-
-    <h2>3. ¿QUÉ TIPOS DE COOKIES UTILIZA ESTA WEB?</h2>
-
-    <h3>3.1. Cookies técnicas o necesarias</h3>
-
-    <p>
-        Son aquellas imprescindibles para permitir la navegación por la
-        página web y la utilización de sus diferentes funciones y servicios.
-    </p>
-
-    <p>Permiten:</p>
-
-    <ul>
-        <li>Mantener la sesión del usuario.</li>
-        <li>Gestionar el carrito de compra.</li>
-        <li>Tramitar pedidos.</li>
-        <li>Procesar pagos.</li>
-        <li>Garantizar la seguridad durante la navegación.</li>
-        <li>Detectar intentos de fraude.</li>
-        <li>Gestionar áreas de acceso restringido.</li>
-        <li>Recordar productos seleccionados durante una sesión.</li>
-    </ul>
-
-    <p>
-        Estas cookies están exentas de consentimiento al resultar necesarias
-        para la prestación del servicio solicitado.
-    </p>
-
-    <h3>3.2. Cookies de análisis</h3>
-
-    <p>
-        Esta página web utiliza Google Analytics, servicio de análisis web
-        proporcionado por Google.
-    </p>
-
-    <p>Estas cookies permiten:</p>
-
-    <ul>
-        <li>Cuantificar el número de visitantes.</li>
-        <li>Medir el tráfico de la web.</li>
-        <li>Analizar el comportamiento de navegación.</li>
-        <li>Conocer las secciones más visitadas.</li>
-        <li>Detectar errores técnicos.</li>
-        <li>Mejorar la experiencia del usuario.</li>
-    </ul>
-
-    <p>
-        La información obtenida tiene una finalidad exclusivamente estadística
-        y de mejora de los servicios.
-    </p>
-
-    <p>
-        Estas cookies solo se instalarán cuando el usuario haya otorgado
-        su consentimiento.
-    </p>
-
-    <h3>3.3. Cookies de publicidad comportamental</h3>
-
-    <p>
-        Estas cookies permiten analizar los hábitos de navegación de los
-        usuarios para crear perfiles que permitan mostrar publicidad
-        personalizada basada en sus intereses.
-    </p>
-
-    <p>Su finalidad es:</p>
-
-    <ul>
-        <li>Mostrar anuncios relevantes.</li>
-        <li>Personalizar promociones y ofertas.</li>
-        <li>Medir la eficacia de campañas publicitarias.</li>
-        <li>Limitar la repetición de anuncios.</li>
-    </ul>
-
-    <p>
-        Estas cookies únicamente se instalarán cuando el usuario las acepte
-        expresamente.
-    </p>
-
-    <h2>4. TITULARIDAD DE LAS COOKIES</h2>
-
-    <p>Las cookies utilizadas en esta página web pueden ser:</p>
-
-    <h3>Cookies propias</h3>
-
-    <p>
-        Son gestionadas directamente por Joyería Aldonza y permiten la
-        prestación de los servicios ofrecidos en la página web.
-    </p>
-
-    <h3>Cookies de terceros</h3>
-
-    <p>
-        La página web puede utilizar servicios prestados por terceros
-        que recopilen información con fines estadísticos o publicitarios.
-    </p>
-
-    <p>Actualmente se utiliza:</p>
-
-    <p><strong>Google Analytics</strong></p>
-    <p><strong>Proveedor:</strong> Google Ireland Limited</p>
-    <p>
-        <strong>Finalidad:</strong> análisis estadístico de la navegación
-        y utilización de la página web.
-    </p>
-
-    <p>
-        Puede consultar la información sobre privacidad y cookies de Google en:
-    </p>
-
-    <ul>
-        <li>
-            <a href="https://policies.google.com/privacy"
-               target="_blank" rel="noopener noreferrer">
-                Política de privacidad de Google
-            </a>
-        </li>
-        <li>
-            <a href="https://policies.google.com/technologies/cookies"
-               target="_blank" rel="noopener noreferrer">
-                Información sobre las cookies de Google
-            </a>
-        </li>
-    </ul>
-
-    <h2>5. BASE JURÍDICA DEL TRATAMIENTO</h2>
-
-    <p>
-        La utilización de las cookies técnicas se basa en la necesidad
-        de prestar correctamente el servicio solicitado por el usuario.
-    </p>
-
-    <p>
-        La utilización de cookies de análisis y publicidad comportamental
-        se fundamenta en el consentimiento expreso otorgado por el usuario
-        mediante el panel de configuración de cookies.
-    </p>
-
-    <h2>6. CONSENTIMIENTO</h2>
-
-    <p>
-        Al acceder por primera vez a la página web, el usuario encontrará
-        un aviso de cookies que le permitirá:
-    </p>
-
-    <ul>
-        <li>Aceptar todas las cookies.</li>
-        <li>Rechazar todas las cookies no necesarias.</li>
-        <li>Configurar sus preferencias de forma granular.</li>
-    </ul>
-
-    <p>
-        La mera navegación por el sitio web no implica aceptación de cookies.
-    </p>
-
-    <p>
-        Las cookies de análisis y publicidad comportamental no se instalarán
-        hasta que el usuario las haya aceptado expresamente.
-    </p>
-
-    <h2>7. CONFIGURACIÓN Y RETIRADA DEL CONSENTIMIENTO</h2>
-
-    <p>
-        El usuario podrá modificar sus preferencias o retirar el consentimiento
-        prestado en cualquier momento mediante el panel de configuración
-        de cookies disponible en la página web.
-    </p>
-
-    <p>
-        La retirada del consentimiento será tan sencilla como su otorgamiento.
-    </p>
-
-    <h2>8. CONSERVACIÓN DE LOS DATOS</h2>
-
-    <p>
-        Las cookies de sesión permanecerán activas mientras dure la navegación
-        y se eliminarán automáticamente al cerrar el navegador.
-    </p>
-
-    <p>
-        En aquellos casos en los que se utilicen cookies persistentes,
-        permanecerán activas únicamente durante el tiempo necesario para
-        cumplir la finalidad para la que fueron instaladas o hasta que
-        el usuario las elimine.
-    </p>
-
-    <h2>9. TRANSFERENCIAS INTERNACIONALES DE DATOS</h2>
-
-    <p>
-        La utilización de Google Analytics puede implicar transferencias
-        internacionales de datos conforme a los mecanismos y garantías
-        establecidos por Google y la normativa aplicable en materia
-        de protección de datos.
-    </p>
-
-    <p>
-        Para más información el usuario puede consultar la política
-        de privacidad de Google.
-    </p>
-
-    <h2>10. ELIMINACIÓN DE COOKIES</h2>
-
-    <p>
-        El usuario puede permitir, bloquear o eliminar las cookies
-        instaladas en su dispositivo mediante la configuración de su navegador.
-    </p>
-
-    <p>
-        La desactivación de determinadas cookies puede afectar al correcto
-        funcionamiento de algunas funcionalidades del sitio web.
-    </p>
-
-    <p>Información para los principales navegadores:</p>
-
-    <ul>
-        <li>Google Chrome.</li>
-        <li>Mozilla Firefox.</li>
-        <li>Microsoft Edge.</li>
-        <li>Safari.</li>
-    </ul>
-
-    <h2>11. DERECHOS DE LOS USUARIOS</h2>
-
-    <p>Los usuarios podrán ejercer los derechos de:</p>
-
-    <ul>
-        <li>Acceso.</li>
-        <li>Rectificación.</li>
-        <li>Supresión.</li>
-        <li>Oposición.</li>
-        <li>Limitación del tratamiento.</li>
-        <li>Portabilidad.</li>
-    </ul>
-
-    <p>Para ejercer estos derechos podrán dirigirse a:</p>
-
-    <p><strong>Javier Llamazares Aldonza</strong></p>
-
-    <p>
-        <strong>Correo electrónico:</strong>
-        <a href="mailto:llamazaresaldonzajavier@gmail.com">
-            llamazaresaldonzajavier@gmail.com
-        </a>
-    </p>
-
-    <p>
-        <strong>Dirección:</strong> Calle Padre Isla, 24002,
-        León (España).
-    </p>
-
-    <p>
-        Asimismo, si consideran que se ha producido una vulneración
-        de sus derechos, podrán presentar una reclamación ante la
-        <a href="https://www.aepd.es/" target="_blank"
-           rel="noopener noreferrer">
-            Agencia Española de Protección de Datos
-        </a>.
-    </p>
-
-    <h2>12. MODIFICACIONES DE LA POLÍTICA DE COOKIES</h2>
-
-    <p>
-        Joyería Aldonza podrá modificar la presente Política de Cookies
-        para adaptarla a novedades legislativas, cambios de criterio
-        de las autoridades de control o modificaciones técnicas
-        de la página web.
-    </p>
-
-    <p>
-        Las modificaciones serán publicadas en esta misma página
-        y entrarán en vigor desde el momento de su publicación.
-    </p>
-
-    <footer>
-        © 2026 JOYERÍA ALDONZA · Todos los derechos reservados.
-    </footer>
+<h1>POLÍTICA DE COOKIES</h1>
+<p class="fecha">Última actualización: 16 de diciembre de 2026</p>
+
+
+<h2>1. IDENTIFICACIÓN DEL RESPONSABLE</h2>
+
+<p>
+En cumplimiento de lo establecido en la normativa vigente en materia
+de servicios de la sociedad de la información y protección de datos
+personales, se informa de los datos identificativos del titular
+de esta página web:
+</p>
+
+<p><strong>Titular de la página web:</strong> JOYERÍA ALDONZA</p>
+<p><strong>Responsable:</strong> Javier Llamazares Aldonza</p>
+<p><strong>NIF:</strong> 18076778K</p>
+<p><strong>Domicilio:</strong> Calle Padre Isla, 24002, León (León), España</p>
+<p><strong>Teléfono:</strong> 722 193 071</p>
+<p><strong>Correo electrónico:</strong> llamazaresaldonzajavier@gmail.com</p>
+
+
+<h2>2. ¿QUÉ SON LAS COOKIES?</h2>
+
+<p>
+Las cookies son pequeños archivos de texto que se descargan y almacenan
+en el dispositivo del usuario cuando visita una página web.
+</p>
+
+<p>
+Estos archivos permiten almacenar y recuperar información sobre
+la navegación realizada, reconocer al usuario, recordar determinadas
+preferencias y mejorar el funcionamiento y la experiencia de navegación.
+</p>
+
+<p>Las cookies pueden utilizarse, entre otras finalidades, para:</p>
+
+<ul>
+<li>Permitir el correcto funcionamiento de la página web.</li>
+<li>Recordar las preferencias de navegación.</li>
+<li>Mantener los productos añadidos al carrito de compra.</li>
+<li>Facilitar la gestión de pedidos.</li>
+<li>Obtener estadísticas sobre el uso de la página web.</li>
+<li>Analizar el comportamiento de navegación.</li>
+<li>Mostrar publicidad personalizada, cuando corresponda.</li>
+</ul>
+
+<p>
+Las cookies no dañan el dispositivo del usuario. No obstante,
+algunas pueden recopilar información relativa a la navegación
+o al dispositivo utilizado.
+</p>
+
+
+<h2>3. TIPOS DE COOKIES</h2>
+
+<h3>3.1. Según su finalidad</h3>
+
+<p><strong>A) Cookies técnicas o necesarias</strong></p>
+
+<p>
+Son aquellas imprescindibles para permitir la navegación por la página
+web y la utilización de las diferentes funcionalidades y servicios disponibles.
+</p>
+
+<p>Permiten, entre otras operaciones:</p>
+
+<ul>
+<li>Controlar el tráfico y la comunicación de datos.</li>
+<li>Identificar la sesión del usuario.</li>
+<li>Mantener los productos seleccionados en el carrito de compra.</li>
+<li>Recordar el contenido del carrito durante la navegación.</li>
+<li>Gestionar el proceso de compra y tramitación de pedidos.</li>
+<li>Facilitar el acceso a determinadas áreas de la página web.</li>
+<li>Garantizar la seguridad de la navegación.</li>
+<li>Detectar actividades fraudulentas.</li>
+<li>Gestionar las preferencias de privacidad y consentimiento.</li>
+</ul>
+
+<p>
+Estas cookies no requieren consentimiento cuando resultan estrictamente
+necesarias para prestar un servicio expresamente solicitado por el usuario
+o para permitir la transmisión de una comunicación.
+</p>
+
+
+<p><strong>B) Cookies de preferencias o personalización</strong></p>
+
+<p>
+Son aquellas que permiten recordar determinadas características
+o preferencias seleccionadas por el usuario para ofrecer una experiencia
+de navegación adaptada a sus necesidades.
+</p>
+
+<p>Pueden utilizarse para recordar aspectos como:</p>
+
+<ul>
+<li>Idioma seleccionado.</li>
+<li>Preferencias de visualización.</li>
+<li>Configuraciones de navegación.</li>
+<li>Opciones previamente seleccionadas.</li>
+</ul>
+
+<p>
+Cuando estas cookies no sean estrictamente necesarias para prestar
+un servicio solicitado por el usuario, se solicitará su consentimiento
+antes de instalarlas.
+</p>
+
+
+<p><strong>C) Cookies de análisis o medición</strong></p>
+
+<p>
+Esta página web utiliza Google Analytics, servicio de análisis web
+proporcionado por Google.
+</p>
+
+<p>Estas cookies permiten:</p>
+
+<ul>
+<li>Cuantificar el número de visitantes.</li>
+<li>Conocer las páginas y secciones más visitadas.</li>
+<li>Analizar el tiempo de permanencia.</li>
+<li>Identificar los dispositivos y navegadores utilizados.</li>
+<li>Conocer la procedencia de las visitas.</li>
+<li>Analizar las interacciones realizadas en la tienda.</li>
+<li>Detectar posibles errores técnicos.</li>
+<li>Mejorar el funcionamiento y la experiencia de usuario.</li>
+</ul>
+
+<p>
+La información obtenida se utiliza con fines estadísticos y de mejora
+de los servicios.
+</p>
+
+<p>
+Estas cookies únicamente se instalarán cuando el usuario haya prestado
+su consentimiento.
+</p>
+
+
+<p><strong>D) Cookies de publicidad y publicidad comportamental</strong></p>
+
+<p>
+Son aquellas que permiten analizar los hábitos de navegación de los usuarios
+para elaborar perfiles y mostrar anuncios adaptados a sus intereses.
+</p>
+
+<p>Cuando se utilicen, podrán servir para:</p>
+
+<ul>
+<li>Mostrar anuncios personalizados.</li>
+<li>Gestionar campañas publicitarias.</li>
+<li>Medir la eficacia de los anuncios.</li>
+<li>Limitar la frecuencia con la que se muestran determinados anuncios.</li>
+<li>Realizar acciones de remarketing.</li>
+<li>Analizar las interacciones con contenidos publicitarios.</li>
+</ul>
+
+<p>
+Estas cookies solamente se utilizarán cuando estén efectivamente
+implementadas en la página web y el usuario haya otorgado su consentimiento.
+</p>
+
+
+<h3>3.2. Según la entidad que las gestione</h3>
+
+<p><strong>A) Cookies propias</strong></p>
+
+<p>
+Son aquellas que se envían al dispositivo del usuario desde un equipo
+o dominio gestionado por Joyería Aldonza y desde el que se presta
+el servicio solicitado.
+</p>
+
+<p><strong>B) Cookies de terceros</strong></p>
+
+<p>
+Son aquellas que se envían al dispositivo del usuario desde un equipo
+o dominio que no es gestionado directamente por Joyería Aldonza,
+sino por otra entidad que trata los datos obtenidos mediante dichas cookies.
+</p>
+
+
+<h3>3.3. Según el tiempo que permanecen activas</h3>
+
+<p><strong>A) Cookies de sesión</strong></p>
+
+<p>
+Son aquellas diseñadas para recopilar y almacenar datos mientras
+el usuario accede a una página web. Desaparecen cuando finaliza
+la sesión de navegación y se cierra el navegador, según su configuración.
+</p>
+
+<p><strong>B) Cookies persistentes</strong></p>
+
+<p>
+Son aquellas en las que los datos permanecen almacenados en el dispositivo
+durante un periodo determinado, que puede variar desde unos minutos
+hasta varios años, dependiendo de su finalidad y configuración.
+</p>
+
+
+<h2>4. COOKIES UTILIZADAS EN ESTA PÁGINA WEB</h2>
+
+<p>
+Joyería Aldonza utiliza cookies propias y, cuando corresponde,
+cookies de terceros para garantizar el funcionamiento de la tienda online,
+analizar la navegación y mejorar los servicios ofrecidos.
+</p>
+
+
+<h3>4.1. Cookies técnicas o necesarias</h3>
+
+<p>
+Estas cookies permiten el funcionamiento básico de la página web
+y de las funcionalidades relacionadas con la navegación y el proceso de compra.
+</p>
+
+<p>
+Entre sus posibles finalidades se encuentran la gestión de sesiones,
+el mantenimiento del carrito, la seguridad y la conservación
+de las preferencias de consentimiento.
+</p>
+
+<p>
+Su duración dependerá de la funcionalidad concreta para la que se utilicen.
+</p>
+
+
+<h3>4.2. Cookies de Google Analytics</h3>
+
+<p>
+Esta página web utiliza Google Analytics, servicio de análisis web
+prestado por Google.
+</p>
+
+<p>
+Los datos obtenidos mediante este servicio permiten analizar
+el comportamiento de navegación y elaborar estadísticas
+sobre la utilización de la página web.
+</p>
+
+<p>
+Entre las cookies que pueden utilizarse en una instalación
+de Google Analytics 4 se encuentran:
+</p>
+
+<div class="tabla-container">
+<table>
+<thead>
+<tr>
+<th>Nombre</th>
+<th>Proveedor</th>
+<th>Finalidad</th>
+<th>Duración habitual</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>_ga</td>
+<td>Google Analytics</td>
+<td>Distinguir usuarios</td>
+<td>Hasta 2 años</td>
+</tr>
+<tr>
+<td>_ga_*</td>
+<td>Google Analytics</td>
+<td>Mantener el estado de sesión</td>
+<td>Hasta 2 años</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<p>
+La duración efectiva de estas cookies puede variar en función
+de la configuración del servicio y de las limitaciones técnicas
+del navegador.
+</p>
+
+<p>
+La instalación de estas cookies requiere el consentimiento previo
+del usuario.
+</p>
+
+
+<h3>4.3. Cookies publicitarias</h3>
+
+<p>
+En caso de que se incorporen herramientas publicitarias de terceros,
+como Google Ads o Meta Pixel, estas podrán utilizar cookies para gestionar
+campañas, medir conversiones y personalizar anuncios.
+</p>
+
+<p>
+La utilización de estos servicios estará condicionada a la obtención
+del consentimiento del usuario.
+</p>
+
+<p>
+La relación de cookies concretas, proveedores y periodos de conservación
+deberá mantenerse actualizada en función de las herramientas publicitarias
+que estén efectivamente instaladas.
+</p>
+
+
+<h2>5. PROVEEDORES EXTERNOS Y TERCEROS</h2>
+
+<p>
+La página web puede utilizar servicios de terceros que, en el desarrollo
+de sus funciones, pueden instalar cookies o acceder a información
+almacenada en el dispositivo del usuario.
+</p>
+
+<p>Actualmente se contempla la utilización del siguiente servicio:</p>
+
+<p><strong>Google Analytics</strong></p>
+
+<ul>
+<li><strong>Proveedor:</strong> Google Ireland Limited.</li>
+<li><strong>Finalidad:</strong> análisis estadístico del tráfico y comportamiento de navegación.</li>
+<li><strong>Tipo de cookies:</strong> análisis o medición.</li>
+<li><strong>Base jurídica:</strong> consentimiento del usuario.</li>
+</ul>
+
+<p>
+Google puede tratar información conforme a sus propias condiciones
+y políticas de privacidad.
+</p>
+
+<p>El usuario puede consultar más información en los siguientes enlaces:</p>
+
+<ul>
+<li>
+<a href="https://policies.google.com/privacy"
+target="_blank" rel="noopener noreferrer">
+Política de privacidad de Google
+</a>
+</li>
+<li>
+<a href="https://policies.google.com/technologies/cookies"
+target="_blank" rel="noopener noreferrer">
+Información sobre las cookies de Google
+</a>
+</li>
+<li>
+<a href="https://marketingplatform.google.com/about/analytics/terms/es/"
+target="_blank" rel="noopener noreferrer">
+Condiciones de Google Analytics
+</a>
+</li>
+</ul>
+
+<p>
+La incorporación de nuevos proveedores o servicios externos podrá
+implicar la actualización de esta Política de Cookies.
+</p>
+
+
+<h2>6. BASE JURÍDICA PARA EL USO DE COOKIES</h2>
+
+<p><strong>Cookies técnicas o necesarias</strong></p>
+
+<p>
+Su utilización se basa en la necesidad de permitir la transmisión
+de comunicaciones electrónicas o prestar un servicio expresamente
+solicitado por el usuario, conforme a las excepciones previstas
+en el artículo 22.2 de la Ley 34/2002, de Servicios de la Sociedad
+de la Información y de Comercio Electrónico.
+</p>
+
+<p><strong>Cookies de preferencias, análisis y publicidad</strong></p>
+
+<p>
+La base jurídica para su utilización es el consentimiento del usuario,
+otorgado mediante los mecanismos de aceptación y configuración
+habilitados en la página web.
+</p>
+
+<p>
+El consentimiento deberá ser libre, específico, informado e inequívoco.
+</p>
+
+<p>
+El usuario podrá retirarlo en cualquier momento.
+</p>
+
+
+<h2>7. CONSENTIMIENTO PARA LA UTILIZACIÓN DE COOKIES</h2>
+
+<p>
+Al acceder por primera vez a la página web, el usuario visualizará
+un panel o aviso de cookies que le permitirá gestionar sus preferencias.
+</p>
+
+<p>El usuario podrá:</p>
+
+<ul>
+<li>Aceptar todas las cookies.</li>
+<li>Rechazar todas las cookies no necesarias.</li>
+<li>Configurar las cookies de forma individual o por categorías de finalidad.</li>
+</ul>
+
+<p>
+Las cookies que no sean estrictamente necesarias permanecerán
+desactivadas hasta que el usuario otorgue su consentimiento.
+</p>
+
+<p>
+La mera navegación por la página web, el desplazamiento por sus contenidos
+o la permanencia en ella no se considerarán una aceptación de las cookies.
+</p>
+
+<p>
+La aceptación de cookies no será obligatoria para navegar por la página web
+ni para acceder a las funcionalidades que no dependan legítimamente de ellas.
+</p>
+
+<p>
+Joyería Aldonza conservará la información necesaria para acreditar
+el consentimiento otorgado, de acuerdo con las obligaciones legales aplicables.
+</p>
+
+
+<h2>8. CONFIGURACIÓN, MODIFICACIÓN Y RETIRADA DEL CONSENTIMIENTO</h2>
+
+<p>
+El usuario podrá modificar sus preferencias o retirar el consentimiento
+prestado en cualquier momento.
+</p>
+
+<p>
+Para ello, tendrá a su disposición un mecanismo de configuración
+de cookies permanentemente accesible desde la página web, por ejemplo,
+mediante un enlace denominado «Configurar cookies» o «Preferencias de cookies».
+</p>
+
+<p>A través de dicho mecanismo podrá:</p>
+
+<ul>
+<li>Consultar las categorías de cookies utilizadas.</li>
+<li>Aceptar o rechazar las cookies no necesarias.</li>
+<li>Modificar las preferencias seleccionadas anteriormente.</li>
+<li>Retirar el consentimiento previamente otorgado.</li>
+</ul>
+
+<p>
+La retirada del consentimiento será tan sencilla como su otorgamiento.
+</p>
+
+<p>
+Los cambios realizados en las preferencias se aplicarán a partir
+de su configuración, sin perjuicio de que el usuario pueda tener
+que eliminar manualmente determinadas cookies ya almacenadas
+en su dispositivo.
+</p>
+
+
+<h2>9. CONSERVACIÓN DE LAS COOKIES</h2>
+
+<p>
+Las cookies permanecerán almacenadas durante el tiempo necesario
+para cumplir la finalidad para la que fueron instaladas.
+</p>
+
+<p>
+Los periodos de conservación dependerán de cada cookie
+y de su configuración.
+</p>
+
+<p>Con carácter general:</p>
+
+<ul>
+<li>Las cookies de sesión se eliminan al finalizar la sesión de navegación o cerrar el navegador, según su funcionamiento.</li>
+<li>Las cookies persistentes permanecen almacenadas durante el periodo establecido por su proveedor.</li>
+<li>Las cookies analíticas mantienen su duración conforme a la configuración del servicio correspondiente.</li>
+<li>Las cookies publicitarias, cuando existan, permanecerán activas durante el periodo establecido por cada proveedor.</li>
+</ul>
+
+<p>
+El usuario podrá eliminar las cookies almacenadas en cualquier momento
+mediante la configuración de su navegador.
+</p>
+
+
+<h2>10. TRANSFERENCIAS INTERNACIONALES DE DATOS</h2>
+
+<p>
+La utilización de servicios de terceros, como Google Analytics,
+puede implicar el tratamiento de información fuera del Espacio
+Económico Europeo.
+</p>
+
+<p>
+Cuando se produzcan transferencias internacionales de datos personales,
+estas deberán realizarse conforme a los requisitos establecidos
+en el Reglamento General de Protección de Datos.
+</p>
+
+<p>
+En particular, podrán utilizarse los mecanismos previstos
+en los artículos 44 y siguientes del RGPD, como:
+</p>
+
+<ul>
+<li>Decisiones de adecuación de la Comisión Europea.</li>
+<li>Cláusulas contractuales tipo aprobadas por la Comisión Europea.</li>
+<li>Otras garantías adecuadas reconocidas por la normativa aplicable.</li>
+</ul>
+
+<p>
+El usuario podrá consultar información adicional sobre el tratamiento
+de datos efectuado por Google en:
+</p>
+
+<p>
+<a href="https://policies.google.com/privacy"
+target="_blank" rel="noopener noreferrer">
+Política de privacidad de Google
+</a>
+</p>
+
+
+<h2>11. CÓMO ELIMINAR O BLOQUEAR LAS COOKIES DESDE EL NAVEGADOR</h2>
+
+<p>
+El usuario puede permitir, bloquear o eliminar las cookies instaladas
+en su dispositivo mediante la configuración de su navegador.
+</p>
+
+<p>
+A continuación, se facilitan enlaces a las instrucciones
+de los principales navegadores:
+</p>
+
+<ul>
+<li>
+<a href="https://support.google.com/chrome/answer/95647"
+target="_blank" rel="noopener noreferrer">
+Google Chrome
+</a>
+</li>
+
+<li>
+<a href="https://support.mozilla.org/es/kb/Borrar%20cookies"
+target="_blank" rel="noopener noreferrer">
+Mozilla Firefox
+</a>
+</li>
+
+<li>
+<a href="https://support.microsoft.com/es-es/microsoft-edge"
+target="_blank" rel="noopener noreferrer">
+Microsoft Edge
+</a>
+</li>
+
+<li>
+<a href="https://support.apple.com/es-es/guide/safari/sfri11471/mac"
+target="_blank" rel="noopener noreferrer">
+Safari
+</a>
+</li>
+</ul>
+
+<p>
+La desactivación o eliminación de determinadas cookies puede afectar
+al funcionamiento de algunas funcionalidades de la página web,
+especialmente aquellas relacionadas con la sesión, el carrito
+de compra o el proceso de adquisición de productos.
+</p>
+
+
+<h2>12. PROTECCIÓN DE DATOS PERSONALES Y DERECHOS DE LOS USUARIOS</h2>
+
+<p>
+La utilización de determinadas cookies puede implicar el tratamiento
+de datos personales, especialmente cuando la información recopilada
+permite identificar directa o indirectamente a una persona física.
+</p>
+
+<p>
+En estos casos, el tratamiento se realizará conforme a lo establecido
+en el Reglamento (UE) 2016/679, General de Protección de Datos,
+y en la Ley Orgánica 3/2018, de Protección de Datos Personales
+y garantía de los derechos digitales.
+</p>
+
+<p>
+El responsable del tratamiento, en los supuestos en los que corresponda
+a Joyería Aldonza, es:
+</p>
+
+<p><strong>Javier Llamazares Aldonza</strong></p>
+
+<p>
+<strong>Correo electrónico:</strong>
+<a href="mailto:llamazaresaldonzajavier@gmail.com">
+llamazaresaldonzajavier@gmail.com
+</a>
+</p>
+
+<p><strong>Domicilio:</strong> Calle Padre Isla, 24002, León (León), España.</p>
+
+<p><strong>Teléfono:</strong> 722 193 071</p>
+
+<p>
+El usuario podrá ejercer los derechos que le reconoce la normativa
+de protección de datos, cuando resulten aplicables:
+</p>
+
+<ul>
+<li>Derecho de acceso.</li>
+<li>Derecho de rectificación.</li>
+<li>Derecho de supresión.</li>
+<li>Derecho de oposición.</li>
+<li>Derecho a la limitación del tratamiento.</li>
+<li>Derecho a la portabilidad de los datos.</li>
+<li>Derecho a retirar el consentimiento en cualquier momento.</li>
+</ul>
+
+<p>
+Para ejercer estos derechos podrá dirigirse al responsable a través
+del correo electrónico indicado, identificando el derecho que desea ejercer.
+</p>
+
+<p>
+Asimismo, el usuario podrá presentar una reclamación ante la Agencia
+Española de Protección de Datos (AEPD) si considera que el tratamiento
+de sus datos personales no se ajusta a la normativa vigente.
+</p>
+
+<p>
+<a href="https://www.aepd.es/"
+target="_blank" rel="noopener noreferrer">
+Agencia Española de Protección de Datos (AEPD)
+</a>
+</p>
+
+<p>
+Para obtener información más detallada sobre el tratamiento
+de datos personales realizado por Joyería Aldonza, el usuario podrá
+consultar la correspondiente Política de Privacidad de la página web.
+</p>
+
+
+<h2>13. ACTUALIZACIONES Y MODIFICACIONES DE LA POLÍTICA DE COOKIES</h2>
+
+<p>
+Joyería Aldonza se reserva el derecho a modificar la presente Política
+de Cookies cuando resulte necesario para adaptarla a novedades legislativas,
+cambios en los criterios de las autoridades de control, modificaciones
+técnicas de la página web o incorporación de nuevos servicios y proveedores.
+</p>
+
+<p>
+Cuando se produzcan modificaciones relevantes en las cookies utilizadas,
+se actualizará la información facilitada al usuario y, cuando corresponda,
+se volverá a solicitar su consentimiento.
+</p>
+
+<p>
+La versión vigente estará disponible permanentemente en esta página web.
+</p>
+
+
+<h2>14. LEGISLACIÓN APLICABLE</h2>
+
+<p>
+La presente Política de Cookies se rige por la legislación española
+y europea aplicable, en particular:
+</p>
+
+<ul>
+<li>Reglamento (UE) 2016/679, General de Protección de Datos (RGPD).</li>
+<li>Ley Orgánica 3/2018, de Protección de Datos Personales y garantía de los derechos digitales (LOPDGDD).</li>
+<li>Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y de Comercio Electrónico (LSSI-CE), especialmente su artículo 22.2.</li>
+<li>Demás disposiciones legales que resulten aplicables.</li>
+</ul>
+
+<p>
+La interpretación y aplicación de esta política se realizará
+de conformidad con los criterios y recomendaciones de la Agencia
+Española de Protección de Datos.
+</p>
+
+
+<footer>
+    © 2026 JOYERÍA ALDONZA · Todos los derechos reservados.
+</footer>
 
 </main>
 
 </body>
 </html>
+
