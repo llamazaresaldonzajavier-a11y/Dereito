@@ -9,7 +9,7 @@
 <style>
 
 body{
-    font-family: Arial, sans-serif;
+    font-family:Arial,sans-serif;
     background:#f5f5f5;
     margin:0;
 }
@@ -26,6 +26,7 @@ body{
 h1{
     text-align:center;
     color:#b5a7a3;
+    margin-bottom:30px;
 }
 
 .form-group{
@@ -37,7 +38,7 @@ label{
     margin-bottom:8px;
 }
 
-input, select{
+input,select{
     width:100%;
     padding:12px;
     border:1px solid #ccc;
@@ -47,8 +48,33 @@ input, select{
 .resumen{
     background:#f8f8f8;
     padding:20px;
-    margin-top:20px;
+    margin-top:30px;
     border-radius:5px;
+    border:1px solid #ddd;
+}
+
+.resumen h3{
+    margin-top:0;
+    margin-bottom:15px;
+}
+
+.confirmacion{
+    margin-top:25px;
+    padding:15px;
+    background:#fafafa;
+    border:1px solid #ddd;
+}
+
+.confirmacion label{
+    display:flex;
+    align-items:flex-start;
+    gap:10px;
+    cursor:pointer;
+}
+
+.confirmacion input{
+    width:auto;
+    margin-top:3px;
 }
 
 .btn{
@@ -57,7 +83,7 @@ input, select{
     color:white;
     border:none;
     padding:15px;
-    margin-top:20px;
+    margin-top:25px;
     cursor:pointer;
     border-radius:4px;
     font-size:16px;
@@ -67,12 +93,18 @@ input, select{
     background:#9f918d;
 }
 
+.btn:disabled{
+    background:#999;
+    cursor:not-allowed;
+}
+
 .aviso{
     margin-top:20px;
     font-size:12px;
     color:#666;
     text-align:center;
 }
+
 .volver-container{
     width:90%;
     max-width:1200px;
@@ -86,21 +118,39 @@ input, select{
     padding:10px 20px;
     border-radius:4px;
     cursor:pointer;
-    font-family:'Montserrat',sans-serif;
 }
 
 .volver-btn:hover{
     background:#9f918d;
 }
 
+.metodos-pago{
+    margin-top:25px;
+    padding:20px;
+    background:#fafafa;
+    border:1px solid #ddd;
+    border-radius:5px;
+}
+
+.metodos-pago ul{
+    margin:10px 0 0;
+    padding-left:20px;
+}
+
+.metodos-pago li{
+    margin-bottom:8px;
+}
+
 </style>
 </head>
-       <div class="volver-container">
-       <button onclick="history.back()" class="volver-btn">
-        ← Volver atrás
-        </button>
-        </div>
+
 <body>
+
+<div class="volver-container">
+    <button onclick="history.back()" class="volver-btn">
+        ← Volver atrás
+    </button>
+</div>
 
 <div class="container">
 
@@ -110,17 +160,17 @@ input, select{
 
         <div class="form-group">
             <label>Nombre y apellidos</label>
-            <input type="text">
+            <input type="text" required>
         </div>
 
         <div class="form-group">
             <label>Correo electrónico</label>
-            <input type="email">
+            <input type="email" required>
         </div>
 
         <div class="form-group">
             <label>Dirección de envío</label>
-            <input type="text">
+            <input type="text" required>
         </div>
 
         <div class="form-group">
@@ -140,32 +190,62 @@ input, select{
 
     </form>
 
+    <div class="metodos-pago">
+
+        <h3>Métodos de pago aceptados</h3>
+
+        <ul>
+            <li>💳 Visa</li>
+            <li>💳 Mastercard</li>
+            <li>📱 Bizum</li>
+            <li>🅿️ PayPal</li>
+            <li>🏦 Transferencia bancaria</li>
+        </ul>
+
+    </div>
+
     <div class="resumen">
-    <h3>Resumen del pedido</h3>
 
-    <p id="importeProductos">
-        Productos: 0,00 €
-    </p>
+        <h3>Resumen del pedido</h3>
 
-    <strong id="totalPedido">
-        Total: 0,00 €
-    </strong>
-</div>
+        <div id="listaProductos"></div>
 
-<div style="margin-top:20px;">
-    <label>
-        <input type="checkbox" id="confirmacionFinal">
-        Confirmo que he leído y acepto las Condiciones Generales de
-        Contratación y que el pedido implica una obligación de pago.
-    </label>
-</div>
+        <hr>
 
-<button class="btn" id="btnPago" disabled>
-    Realizar pedido con obligación de pago
-</button>
+        <p id="importeProductos">
+            Productos: 0,00 €
+        </p>
 
-    <button class="btn" onclick="mostrarMensaje()">
-        Pagar ahora
+        <strong id="totalPedido">
+            Total: 0,00 €
+        </strong>
+
+    </div>
+
+    <div class="confirmacion">
+
+        <label>
+
+            <input
+                type="checkbox"
+                id="confirmacionFinal"
+            >
+
+            <span>
+                Confirmo que he leído y acepto las Condiciones Generales de
+                Contratación y que el pedido implica una obligación de pago.
+            </span>
+
+        </label>
+
+    </div>
+
+    <button
+        class="btn"
+        id="btnPago"
+        disabled
+    >
+        Realizar pedido con obligación de pago
     </button>
 
     <div class="aviso">
@@ -176,13 +256,86 @@ input, select{
 
 <script>
 
-function mostrarMensaje(){
+const carrito =
+JSON.parse(
+localStorage.getItem("carrito")
+) || [];
 
-    alert(
-        "Pedido realizado correctamente. Esta es una simulación académica y no se ha procesado ningún pago real."
-    );
+const listaProductos =
+document.getElementById("listaProductos");
+
+const importeProductos =
+document.getElementById("importeProductos");
+
+const totalPedido =
+document.getElementById("totalPedido");
+
+const checkbox =
+document.getElementById(
+"confirmacionFinal"
+);
+
+const botonPago =
+document.getElementById(
+"btnPago"
+);
+
+let total = 0;
+
+if(carrito.length === 0){
+
+    listaProductos.innerHTML =
+    "<p>No hay productos en el carrito.</p>";
+
+}else{
+
+    carrito.forEach(producto => {
+
+        total += producto.precio;
+
+        listaProductos.innerHTML += `
+            <p>
+                ${producto.nombre}
+                -
+                ${producto.precio.toFixed(2)} €
+            </p>
+        `;
+
+    });
 
 }
+
+importeProductos.textContent =
+`Productos: ${total.toFixed(2)} €`;
+
+totalPedido.textContent =
+`Total: ${total.toFixed(2)} €`;
+
+checkbox.addEventListener(
+"change",
+()=>{
+
+    botonPago.disabled =
+    !checkbox.checked;
+
+});
+
+botonPago.addEventListener(
+"click",
+()=>{
+
+    alert(
+"Pedido realizado correctamente. Esta es una simulación académica y no se ha procesado ningún pago real."
+    );
+
+    localStorage.removeItem(
+    "carrito"
+    );
+
+    window.location.href =
+    "index.html";
+
+});
 
 </script>
 
